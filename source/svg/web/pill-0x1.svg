@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 272 144" width="272" height="144" data-shape="pill" data-box="0,0,224,96" data-inputs="" data-outputs="236.0,48.0" class="nd f-glass" style="--c:#F0569D"><title>Snap node shape: Pill, 0 in / 1 out</title><desc>Recolor: change --c in the style attribute of this svg element. Every edge, light and shade follows.</desc><style>
+.nd{--c:#5468FF;--glass:30%;
+  --rim:color-mix(in oklab,var(--c),#0b0d1a 30%);}
+.nd .b{fill:var(--c);stroke:var(--rim);stroke-width:2;stroke-linejoin:round}
+.nd .lit{fill:url(#g-lit)}
+.nd .shd{fill:url(#g-shade)}
+.nd .hi{fill:#fff;opacity:.58}
+.nd .lo{fill:#000;opacity:.16}
+.nd .eye{fill:#fff;opacity:.95}
+.nd .face{fill:color-mix(in oklab,var(--c),#fff 24%)}
+.nd .stitch{fill:none;stroke:#fff;stroke-opacity:.6;stroke-width:1.6;stroke-dasharray:5 5;stroke-linecap:round}
+.nd.f-orb .lit{fill:url(#g-orb)}
+.nd.f-glass .b{fill:color-mix(in oklab,var(--c) var(--glass),transparent);stroke:var(--c);stroke-width:3}
+.nd.f-glass .lit{fill:url(#g-glass)}
+.nd.f-glass .hi{opacity:.92}
+.nd.f-glass .lo{fill:#fff;opacity:.38}
+.nd.f-split .b{fill:color-mix(in oklab,var(--c) var(--glass),transparent);stroke:var(--c);stroke-width:3}
+.nd.f-split .face{fill:var(--c)}
+.nd.f-split .lit{fill:url(#g-glass)}
+.nd.f-split .hi{opacity:.9}
+.nd.f-split .lo{fill:#fff;opacity:.32}
+.nd.f-line .b{stroke:var(--rim);stroke-width:1.6}
+.nd.f-hex .face{fill:color-mix(in oklab,var(--c),#fff 20%)}
+.nd.f-folder .face{fill:color-mix(in oklab,var(--c),#fff 30%)}
+</style><defs><linearGradient id="g-lit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".14"/></linearGradient>
+<linearGradient id="g-glass" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".38" stop-color="#fff" stop-opacity=".10"/><stop offset=".39" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="g-orb" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#fff" stop-opacity=".62"/><stop offset=".3" stop-color="#fff" stop-opacity=".16"/><stop offset=".62" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></radialGradient></defs><path class="b" fill-rule="evenodd" d="M45.06 0.09C41.70 0.36 39.24 0.74 36.62 1.38C17.93 5.95 3.74 21.27 0.64 40.25C0.18 43.11 0.06 44.51 0.06 48.00C0.06 51.49 0.18 52.89 0.64 55.75C3.94 75.95 19.71 91.84 39.94 95.30C43.83 95.97 39.68 95.94 112.00 95.94C184.33 95.94 180.18 95.97 184.06 95.30C199.51 92.65 212.61 82.72 219.39 68.55C220.79 65.61 222.44 63.95 227.38 60.50C232.96 56.60 234.76 54.47 235.71 50.67C236.01 49.49 236.01 46.51 235.71 45.33C234.76 41.52 232.96 39.40 227.38 35.50C222.44 32.05 220.79 30.39 219.39 27.45C212.69 13.41 199.74 3.52 184.45 0.75C180.38 0.01 186.39 0.07 112.75 0.06C75.80 0.05 45.34 0.06 45.06 0.09Z"/><path class="lit" fill-rule="evenodd" d="M45.06 0.09C41.70 0.36 39.24 0.74 36.62 1.38C17.93 5.95 3.74 21.27 0.64 40.25C0.18 43.11 0.06 44.51 0.06 48.00C0.06 51.49 0.18 52.89 0.64 55.75C3.94 75.95 19.71 91.84 39.94 95.30C43.83 95.97 39.68 95.94 112.00 95.94C184.33 95.94 180.18 95.97 184.06 95.30C199.51 92.65 212.61 82.72 219.39 68.55C220.79 65.61 222.44 63.95 227.38 60.50C232.96 56.60 234.76 54.47 235.71 50.67C236.01 49.49 236.01 46.51 235.71 45.33C234.76 41.52 232.96 39.40 227.38 35.50C222.44 32.05 220.79 30.39 219.39 27.45C212.69 13.41 199.74 3.52 184.45 0.75C180.38 0.01 186.39 0.07 112.75 0.06C75.80 0.05 45.34 0.06 45.06 0.09Z"/><path class="hi" d="M45.06 0.09C36.31 0.81 29.26 3.09 22.41 7.40C9.10 15.77 0.55 30.56 0.08 45.96C0.05 46.97 0.05 47.59 0.08 47.31C0.10 47.04 0.19 46.16 0.26 45.38C1.28 34.62 6.25 24.15 14.08 16.32C21.93 8.47 31.91 3.72 43.19 2.47C45.41 2.24 178.59 2.24 180.81 2.47C197.76 4.35 212.11 14.47 219.39 29.70C220.79 32.64 222.44 34.30 227.38 37.75C233.21 41.82 235.04 44.08 235.82 48.16L236.00 49.06L235.95 47.56C235.86 45.26 235.28 43.35 234.05 41.47C232.91 39.71 231.15 38.14 227.38 35.50C222.44 32.05 220.79 30.39 219.39 27.45C212.69 13.41 199.74 3.52 184.45 0.75C180.38 0.01 186.39 0.07 112.75 0.06C75.80 0.05 45.34 0.06 45.06 0.09Z"/><path class="lo" d="M235.88 47.35C235.88 47.90 235.44 49.50 235.01 50.49C233.89 53.15 232.11 54.94 227.38 58.25C222.44 61.70 220.79 63.36 219.39 66.30C212.11 81.53 197.76 91.65 180.81 93.53C178.59 93.76 45.41 93.76 43.19 93.53C27.14 91.75 13.55 82.70 5.83 68.65C2.88 63.28 0.83 56.66 0.26 50.62C0.19 49.84 0.10 48.96 0.08 48.69C0.05 48.41 0.05 49.02 0.08 50.04C0.44 61.78 5.54 73.38 14.08 81.92C21.93 89.78 31.91 94.53 43.19 95.78C45.41 96.01 178.59 96.01 180.81 95.78C197.76 93.90 212.11 83.78 219.39 68.55C220.79 65.61 222.44 63.95 227.38 60.50C232.91 56.64 234.68 54.58 235.64 50.89C235.89 49.96 236.12 47.00 235.95 47.00C235.91 47.00 235.88 47.16 235.88 47.35Z"/><circle class="eye" cx="227.0" cy="48.0" r="3.6"/></svg>
